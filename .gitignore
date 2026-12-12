@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+data/products.jsonl
+data/cards.jsonl
+data/cards_state.json
+data/*.log

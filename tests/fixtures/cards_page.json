@@ -1,0 +1,2948 @@
+{
+  "data": {
+    "url": "/parfjumerija",
+    "cardsCount": 18322,
+    "productCount": 18322,
+    "pagination": {
+      "nextPage": true,
+      "previousPage": false
+    },
+    "cards": [
+      {
+        "cardType": "product",
+        "cardSizeScreen": {
+          "fullhd": "S",
+          "tablet": "S",
+          "mobile": "S"
+        },
+        "product": {
+          "price": {
+            "regular": {
+              "currency": "RUB",
+              "amount": 22500,
+              "denominator": 1
+            },
+            "loyalty": {
+              "currency": "RUB",
+              "amount": 20250,
+              "denominator": 1
+            },
+            "actual": {
+              "currency": "RUB",
+              "amount": 20250,
+              "denominator": 1
+            },
+            "old": null,
+            "viewOptions": {
+              "priceFrom": true,
+              "crossPrice": false,
+              "useDiscount": false,
+              "discountPercent": 10
+            },
+            "hasLoyalty": true
+          },
+          "itemId": "19000551469",
+          "mainVariantItemId": "19000551469",
+          "name": "rose",
+          "productType": "парфюмерная вода",
+          "type": "Product",
+          "brand": "La Sultane de Saba",
+          "imageUrls": [
+            {
+              "url": "https://ccdn.goldapple.ru/p/p/19000551469/web/696d674d61696e566572746963616c5f31643233666666623236363034633436383836386137353130373362383730638df28fa2e0a7844${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://ccdn.goldapple.ru/p/p/19000551469/web/696d6741646431566572746963616c5f36343936356638336233613634343231386239343465326131356631393935368df28fa36193e79${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://ccdn.goldapple.ru/p/p/19000551469/web/696d6741646432566572746963616c5f30616538346134646563656234386461393462303736663065343063303662658df28fa3bfb8466${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://ccdn.goldapple.ru/p/p/19000551469/web/696d6741646433566572746963616c5f32636338313336366537353534646530623335623961393063316532343139358df28fa40e5cfc9${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://ccdn.goldapple.ru/p/p/19000551469/web/696d6741646434566572746963616c5f30666337666461653131383534653438383634343038666666343234653661308df28fa4413909c${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            }
+          ],
+          "favourite": false,
+          "attributes": {
+            "units": {
+              "count": 1,
+              "values": [
+                "100"
+              ],
+              "currentUnitValue": "100",
+              "name": "мл"
+            },
+            "colors": {
+              "count": 0,
+              "values": [],
+              "name": ""
+            }
+          },
+          "labels": [
+            {
+              "id": "new GA",
+              "group": "standard",
+              "resource": {
+                "resourceUrl": {
+                  "url": "https://pcdn.goldapple.ru/p/sl/5374616e646172645f6e6577204741/6c6162656c3662303663306164343735303030373238656562643134388df4ae3d723e176.png",
+                  "format": [],
+                  "screen": []
+                },
+                "resourceType": "image"
+              }
+            },
+            {
+              "id": "hit",
+              "group": "standard",
+              "resource": {
+                "resourceUrl": {
+                  "url": "https://pcdn.goldapple.ru/p/sl/5374616e646172645f686974/6c6162656c3634633238366566316131666231663031383937323134338db8eb27234c6d8.png",
+                  "format": [],
+                  "screen": []
+                },
+                "resourceType": "image"
+              }
+            }
+          ],
+          "isAdult": false,
+          "inStock": true,
+          "url": "/19000551469-la-sultane-de-saba-rose",
+          "configurable": false,
+          "needOnlineConsultation": false,
+          "availableInCountry": true,
+          "reviews": {
+            "rating": 5,
+            "reviewsCount": 7
+          },
+          "beautiesPrelaunch": false,
+          "hasSubscription": false,
+          "dolyame": [
+            {
+              "amount": 5625,
+              "currency": "RUB",
+              "denominator": 1
+            },
+            {
+              "amount": 5625,
+              "currency": "RUB",
+              "denominator": 1
+            },
+            {
+              "amount": 5625,
+              "currency": "RUB",
+              "denominator": 1
+            },
+            {
+              "amount": 5625,
+              "currency": "RUB",
+              "denominator": 1
+            }
+          ],
+          "scope": "product"
+        }
+      },
+      {
+        "cardType": "product",
+        "cardSizeScreen": {
+          "fullhd": "S",
+          "tablet": "S",
+          "mobile": "S"
+        },
+        "product": {
+          "price": {
+            "regular": {
+              "currency": "RUB",
+              "amount": 13420,
+              "denominator": 1
+            },
+            "loyalty": {
+              "currency": "RUB",
+              "amount": 12078,
+              "denominator": 1
+            },
+            "actual": {
+              "currency": "RUB",
+              "amount": 12078,
+              "denominator": 1
+            },
+            "old": null,
+            "viewOptions": {
+              "priceFrom": true,
+              "crossPrice": false,
+              "useDiscount": false,
+              "discountPercent": 10
+            },
+            "hasLoyalty": true
+          },
+          "itemId": "19000553718",
+          "mainVariantItemId": "19000553718",
+          "name": "DYLAN PURPLE pour femme",
+          "productType": "Подарочный парфюмерный набор",
+          "type": "Product",
+          "brand": "Versace",
+          "imageUrls": [
+            {
+              "url": "https://cdn-01.goldapple.ru/p/p/19000553718/web/696d674d61696e566572746963616c5f30346438316334313733383834376337613238396461346431633633316530368df2f7ecc31b64a${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            }
+          ],
+          "favourite": false,
+          "attributes": {
+            "units": {
+              "count": 1,
+              "values": [
+                "2"
+              ],
+              "currentUnitValue": "2",
+              "name": "шт"
+            },
+            "colors": {
+              "count": 0,
+              "values": [],
+              "name": ""
+            }
+          },
+          "labels": [
+            {
+              "id": "new GA",
+              "group": "standard",
+              "resource": {
+                "resourceUrl": {
+                  "url": "https://pcdn.goldapple.ru/p/sl/5374616e646172645f6e6577204741/6c6162656c3662303663306164343735303030373238656562643134388df4ae3d723e176.png",
+                  "format": [],
+                  "screen": []
+                },
+                "resourceType": "image"
+              }
+            }
+          ],
+          "isAdult": false,
+          "inStock": true,
+          "url": "/19000553718-versace-dylan-purple",
+          "configurable": false,
+          "needOnlineConsultation": false,
+          "availableInCountry": true,
+          "beautiesPrelaunch": false,
+          "hasSubscription": false,
+          "dolyame": [
+            {
+              "amount": 3355,
+              "currency": "RUB",
+              "denominator": 1
+            },
+            {
+              "amount": 3355,
+              "currency": "RUB",
+              "denominator": 1
+            },
+            {
+              "amount": 3355,
+              "currency": "RUB",
+              "denominator": 1
+            },
+            {
+              "amount": 3355,
+              "currency": "RUB",
+              "denominator": 1
+            }
+          ],
+          "scope": "product"
+        }
+      },
+      {
+        "cardType": "product",
+        "cardSizeScreen": {
+          "fullhd": "L",
+          "tablet": "M",
+          "mobile": "L"
+        },
+        "product": {
+          "price": {
+            "regular": {
+              "currency": "RUB",
+              "amount": 7000,
+              "denominator": 1
+            },
+            "discount": {
+              "currency": "RUB",
+              "amount": 4200,
+              "denominator": 1
+            },
+            "actual": {
+              "currency": "RUB",
+              "amount": 4200,
+              "denominator": 1
+            },
+            "old": {
+              "currency": "RUB",
+              "amount": 7000,
+              "denominator": 1
+            },
+            "viewOptions": {
+              "priceFrom": true,
+              "crossPrice": false,
+              "useDiscount": false,
+              "discountPercent": 40
+            },
+            "hasLoyalty": false
+          },
+          "itemId": "19000257717",
+          "mainVariantItemId": "19000257717",
+          "name": "Mesmerize me",
+          "productType": "Парфюмерная вода",
+          "type": "Product",
+          "brand": "FOR ME by gold apple",
+          "imageUrls": [
+            {
+              "url": "https://cdn-01.goldapple.ru/p/p/19000257717/web/696d674d61696e566572746963616c5f30353361626565613739646434333465616636336237343266643837386330668df10370a0e98b1${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://cdn-01.goldapple.ru/p/p/19000257717/web/696d6741646431566572746963616c5f62313634306639306334643434373732626632653534353662363531643332648df103710dfe800${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://cdn-01.goldapple.ru/p/p/19000257717/web/696d6741646432566572746963616c5f35656336666230646537343334623961383330653336333363623165386365308df103717226c37${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://cdn-01.goldapple.ru/p/p/19000257717/web/696d6741646433566572746963616c5f37323935613038366466373934366638623931616266646431333636373631638df10371fb4b318${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            }
+          ],
+          "favourite": false,
+          "attributes": {
+            "units": {
+              "count": 1,
+              "values": [
+                "100"
+              ],
+              "currentUnitValue": "100",
+              "name": "мл"
+            },
+            "colors": {
+              "count": 0,
+              "values": [],
+              "name": ""
+            }
+          },
+          "labels": [
+            {
+              "id": "discount",
+              "group": "standard",
+              "backgroundColor": "#1a1919",
+              "text": "40%",
+              "textColor": "#d8f913",
+              "textGravity": [
+                "bottom",
+                "middle"
+              ]
+            },
+            {
+              "id": "hit",
+              "group": "standard",
+              "resource": {
+                "resourceUrl": {
+                  "url": "https://pcdn.goldapple.ru/p/sl/5374616e646172645f686974/6c6162656c3634633238366566316131666231663031383937323134338db8eb27234c6d8.png",
+                  "format": [],
+                  "screen": []
+                },
+                "resourceType": "image"
+              }
+            }
+          ],
+          "isAdult": false,
+          "inStock": true,
+          "url": "/19000257717-mesmerize-me",
+          "configurable": false,
+          "needOnlineConsultation": false,
+          "availableInCountry": true,
+          "reviews": {
+            "rating": 4.5,
+            "reviewsCount": 69
+          },
+          "beautiesPrelaunch": false,
+          "hasSubscription": false,
+          "shortVideos": [
+            {
+              "videoUrl": {
+                "url": "https://vcdn.goldapple.ru/p/p/19000257717/s/6abc265ccc4f8fd5287225a2${screen}.${format}",
+                "format": [
+                  "mp4"
+                ],
+                "screen": [
+                  "fullhd",
+                  "tablet",
+                  "mobile"
+                ]
+              },
+              "videoThumbnail": {
+                "url": "https://cdn-01.goldapple.ru/p/p/19000257717/video/s/6abc265ccc4f8fd5287225a3${screen}.${format}",
+                "format": [
+                  "webp",
+                  "jpg"
+                ],
+                "screen": [
+                  "fullhd",
+                  "tablet",
+                  "mobile"
+                ]
+              },
+              "position": 0
+            }
+          ],
+          "scope": "product",
+          "promocode": {
+            "displayCode": "ПЯТНИЦА",
+            "profit": "до −25%"
+          }
+        }
+      },
+      {
+        "cardType": "product",
+        "cardSizeScreen": {
+          "fullhd": "S",
+          "tablet": "S",
+          "mobile": "S"
+        },
+        "product": {
+          "price": {
+            "regular": {
+              "currency": "RUB",
+              "amount": 9900,
+              "denominator": 1
+            },
+            "loyalty": {
+              "currency": "RUB",
+              "amount": 8910,
+              "denominator": 1
+            },
+            "actual": {
+              "currency": "RUB",
+              "amount": 8910,
+              "denominator": 1
+            },
+            "old": null,
+            "viewOptions": {
+              "priceFrom": true,
+              "crossPrice": false,
+              "useDiscount": false,
+              "discountPercent": 10
+            },
+            "hasLoyalty": true
+          },
+          "itemId": "19000473211",
+          "mainVariantItemId": "19000473211",
+          "name": "CHERRY BASS",
+          "productType": "парфюмерная вода",
+          "type": "Product",
+          "brand": "Noise",
+          "imageUrls": [
+            {
+              "url": "https://ccdn.goldapple.ru/p/p/19000473211/web/696d674d61696e566572746963616c5f30383461376236616137626434393834626136363030346265303636306263398df0d6d1ded99d0${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://ccdn.goldapple.ru/p/p/19000473211/web/696d6741646431566572746963616c5f62663737336563383431633834356232623433623766353863663933643733338df0d6d276b5293${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://ccdn.goldapple.ru/p/p/19000473211/web/696d6741646432566572746963616c5f33623833373961333436653834626239396262336461363533303435316361348df0d6d3150fa35${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://ccdn.goldapple.ru/p/p/19000473211/web/696d6741646433566572746963616c5f35313564396664353366323834313538623433663865386539396364396166398df0d6d39f26e72${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://ccdn.goldapple.ru/p/p/19000473211/web/696d6741646434566572746963616c5f33326336336633643732356134373434626662306330643961643330373634318df0d6d4155bbb7${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            }
+          ],
+          "favourite": false,
+          "attributes": {
+            "units": {
+              "count": 1,
+              "values": [
+                "50"
+              ],
+              "currentUnitValue": "50",
+              "name": "мл"
+            },
+            "colors": {
+              "count": 0,
+              "values": [],
+              "name": ""
+            }
+          },
+          "labels": [
+            {
+              "id": "hit",
+              "group": "standard",
+              "resource": {
+                "resourceUrl": {
+                  "url": "https://pcdn.goldapple.ru/p/sl/5374616e646172645f686974/6c6162656c3634633238366566316131666231663031383937323134338db8eb27234c6d8.png",
+                  "format": [],
+                  "screen": []
+                },
+                "resourceType": "image"
+              }
+            }
+          ],
+          "isAdult": false,
+          "inStock": true,
+          "url": "/19000473211-noise-cherry-bass",
+          "configurable": false,
+          "needOnlineConsultation": false,
+          "availableInCountry": true,
+          "reviews": {
+            "rating": 4.5,
+            "reviewsCount": 8
+          },
+          "beautiesPrelaunch": false,
+          "hasSubscription": false,
+          "dolyame": [
+            {
+              "amount": 2475,
+              "currency": "RUB",
+              "denominator": 1
+            },
+            {
+              "amount": 2475,
+              "currency": "RUB",
+              "denominator": 1
+            },
+            {
+              "amount": 2475,
+              "currency": "RUB",
+              "denominator": 1
+            },
+            {
+              "amount": 2475,
+              "currency": "RUB",
+              "denominator": 1
+            }
+          ],
+          "scope": "product"
+        }
+      },
+      {
+        "cardType": "product",
+        "cardSizeScreen": {
+          "fullhd": "S",
+          "tablet": "S",
+          "mobile": "S"
+        },
+        "product": {
+          "price": {
+            "regular": {
+              "currency": "RUB",
+              "amount": 24100,
+              "denominator": 1
+            },
+            "loyalty": {
+              "currency": "RUB",
+              "amount": 21690,
+              "denominator": 1
+            },
+            "actual": {
+              "currency": "RUB",
+              "amount": 21690,
+              "denominator": 1
+            },
+            "old": null,
+            "viewOptions": {
+              "priceFrom": true,
+              "crossPrice": false,
+              "useDiscount": false,
+              "discountPercent": 10
+            },
+            "hasLoyalty": true
+          },
+          "itemId": "19000503934",
+          "mainVariantItemId": "19000503934",
+          "name": "Âme de Fleur",
+          "productType": "Парфюмерная вода",
+          "type": "Product",
+          "brand": "Liquides Imaginaires",
+          "imageUrls": [
+            {
+              "url": "https://ccdn.goldapple.ru/p/p/19000503934/web/696d674d61696e566572746963616c5f61343234643563666435633034376337393533363361646238613363653338638df122cda23543a${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://ccdn.goldapple.ru/p/p/19000503934/web/696d6741646431566572746963616c5f38393861333035313030383334386562623735666438373730373132316638318df122ce36e26e2${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://ccdn.goldapple.ru/p/p/19000503934/web/696d6741646432566572746963616c5f36363665346262636164373734653236393531363435613137383533626162658df122ceb0ce70b${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://ccdn.goldapple.ru/p/p/19000503934/web/696d6741646433566572746963616c5f62356132393866633238373734313738383163663635343638646335316438358df122cf0725494${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            }
+          ],
+          "favourite": false,
+          "attributes": {
+            "units": {
+              "count": 1,
+              "values": [
+                "100"
+              ],
+              "currentUnitValue": "100",
+              "name": "мл"
+            },
+            "colors": {
+              "count": 0,
+              "values": [],
+              "name": ""
+            }
+          },
+          "labels": [
+            {
+              "id": "hit",
+              "group": "standard",
+              "resource": {
+                "resourceUrl": {
+                  "url": "https://pcdn.goldapple.ru/p/sl/5374616e646172645f686974/6c6162656c3634633238366566316131666231663031383937323134338db8eb27234c6d8.png",
+                  "format": [],
+                  "screen": []
+                },
+                "resourceType": "image"
+              }
+            }
+          ],
+          "isAdult": false,
+          "inStock": true,
+          "url": "/19000503934-liquides-imaginaires-ame-de-fleur",
+          "configurable": false,
+          "needOnlineConsultation": false,
+          "availableInCountry": true,
+          "reviews": {
+            "rating": 4.7,
+            "reviewsCount": 105
+          },
+          "beautiesPrelaunch": false,
+          "hasSubscription": false,
+          "scope": "product",
+          "promocode": {
+            "displayCode": "ПЯТНИЦА",
+            "profit": "до −25%"
+          }
+        }
+      },
+      {
+        "cardType": "product",
+        "cardSizeScreen": {
+          "fullhd": "L",
+          "tablet": "M",
+          "mobile": "L"
+        },
+        "product": {
+          "price": {
+            "regular": {
+              "currency": "RUB",
+              "amount": 41533,
+              "denominator": 1
+            },
+            "actual": {
+              "currency": "RUB",
+              "amount": 41533,
+              "denominator": 1
+            },
+            "old": null,
+            "viewOptions": {
+              "priceFrom": false,
+              "crossPrice": false,
+              "useDiscount": false,
+              "discountPercent": 0
+            },
+            "hasLoyalty": false
+          },
+          "itemId": "19000467379",
+          "mainVariantItemId": "19000467379",
+          "name": "Absolu Aventus",
+          "productType": "Парфюмерная вода",
+          "type": "Product",
+          "brand": "Creed",
+          "imageUrls": [
+            {
+              "url": "https://cdn-01.goldapple.ru/p/p/19000467379/web/696d674d61696e566572746963616c5f64323666653934383633366634353635386361336638386161353663653039388df1230f7738013${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://cdn-01.goldapple.ru/p/p/19000467379/web/696d6741646431566572746963616c5f37346361616236336364353234353238393538633535383932653736326530658df1230fdc9c488${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            }
+          ],
+          "favourite": false,
+          "attributes": {
+            "units": {
+              "count": 2,
+              "values": [
+                "50",
+                "100"
+              ],
+              "currentUnitValue": "100",
+              "name": "мл"
+            },
+            "colors": {
+              "count": 0,
+              "values": [],
+              "name": ""
+            }
+          },
+          "labels": [
+            {
+              "id": "hit",
+              "group": "standard",
+              "resource": {
+                "resourceUrl": {
+                  "url": "https://pcdn.goldapple.ru/p/sl/5374616e646172645f686974/6c6162656c3634633238366566316131666231663031383937323134338db8eb27234c6d8.png",
+                  "format": [],
+                  "screen": []
+                },
+                "resourceType": "image"
+              }
+            }
+          ],
+          "isAdult": false,
+          "inStock": true,
+          "url": "/19000467379-absolu-aventus",
+          "configurable": true,
+          "needOnlineConsultation": false,
+          "availableInCountry": true,
+          "reviews": {
+            "rating": 4.8,
+            "reviewsCount": 20
+          },
+          "beautiesPrelaunch": false,
+          "hasSubscription": false,
+          "dolyame": [
+            {
+              "amount": 10383,
+              "currency": "RUB",
+              "denominator": 1
+            },
+            {
+              "amount": 10383,
+              "currency": "RUB",
+              "denominator": 1
+            },
+            {
+              "amount": 10383,
+              "currency": "RUB",
+              "denominator": 1
+            },
+            {
+              "amount": 10384,
+              "currency": "RUB",
+              "denominator": 1
+            }
+          ],
+          "scope": "product"
+        }
+      },
+      {
+        "cardType": "product",
+        "cardSizeScreen": {
+          "fullhd": "S",
+          "tablet": "S",
+          "mobile": "S"
+        },
+        "product": {
+          "price": {
+            "regular": {
+              "currency": "RUB",
+              "amount": 8726,
+              "denominator": 1
+            },
+            "loyalty": {
+              "currency": "RUB",
+              "amount": 7853,
+              "denominator": 1
+            },
+            "actual": {
+              "currency": "RUB",
+              "amount": 7853,
+              "denominator": 1
+            },
+            "old": null,
+            "viewOptions": {
+              "priceFrom": true,
+              "crossPrice": false,
+              "useDiscount": false,
+              "discountPercent": 10
+            },
+            "hasLoyalty": true
+          },
+          "itemId": "19000522119",
+          "mainVariantItemId": "19000522117",
+          "name": "TRIPLE BLACK VANILLA",
+          "productType": "парфюмерная вода",
+          "type": "Product",
+          "brand": "L'atelier parfum",
+          "imageUrls": [
+            {
+              "url": "https://ccdn.goldapple.ru/p/p/19000522119/web/696d674d61696e566572746963616c5f33393763646465393261666234663431623063383835643864303237346233318df0d2e1e6f7c9b${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://ccdn.goldapple.ru/p/p/19000522119/web/696d6741646431566572746963616c5f66626361626435383035366234366165616232393565393130636331386234388df0d2e2347aa58${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://ccdn.goldapple.ru/p/p/19000522119/web/696d6741646432566572746963616c5f30353833643366656662393734353964396265333030653131646165353035308df0d2e27979806${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://ccdn.goldapple.ru/p/p/19000522119/web/696d6741646433566572746963616c5f65613333316361393333613734353639383138616336663866663133386234308df0d2e2d251d22${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://ccdn.goldapple.ru/p/p/19000522119/web/696d6741646434566572746963616c5f64363430373933613863626234643931393032343932363163306361373837398df0d2e31a1dc44${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            }
+          ],
+          "favourite": false,
+          "attributes": {
+            "units": {
+              "count": 2,
+              "values": [
+                "50",
+                "100"
+              ],
+              "currentUnitValue": "50",
+              "name": "мл"
+            },
+            "colors": {
+              "count": 0,
+              "values": [],
+              "name": ""
+            }
+          },
+          "labels": [
+            {
+              "id": "new GA",
+              "group": "standard",
+              "resource": {
+                "resourceUrl": {
+                  "url": "https://pcdn.goldapple.ru/p/sl/5374616e646172645f6e6577204741/6c6162656c3662303663306164343735303030373238656562643134388df4ae3d723e176.png",
+                  "format": [],
+                  "screen": []
+                },
+                "resourceType": "image"
+              }
+            },
+            {
+              "id": "hit",
+              "group": "standard",
+              "resource": {
+                "resourceUrl": {
+                  "url": "https://pcdn.goldapple.ru/p/sl/5374616e646172645f686974/6c6162656c3634633238366566316131666231663031383937323134338db8eb27234c6d8.png",
+                  "format": [],
+                  "screen": []
+                },
+                "resourceType": "image"
+              }
+            }
+          ],
+          "isAdult": false,
+          "inStock": true,
+          "url": "/19000522119-l-atelier-parfum",
+          "configurable": true,
+          "needOnlineConsultation": false,
+          "availableInCountry": true,
+          "reviews": {
+            "rating": 5,
+            "reviewsCount": 10
+          },
+          "beautiesPrelaunch": false,
+          "hasSubscription": false,
+          "scope": "product",
+          "promocode": {
+            "displayCode": "ПЯТНИЦА",
+            "profit": "до −25%"
+          }
+        }
+      },
+      {
+        "cardType": "product",
+        "cardSizeScreen": {
+          "fullhd": "S",
+          "tablet": "S",
+          "mobile": "S"
+        },
+        "product": {
+          "price": {
+            "regular": {
+              "currency": "RUB",
+              "amount": 10319,
+              "denominator": 1
+            },
+            "loyalty": {
+              "currency": "RUB",
+              "amount": 9287,
+              "denominator": 1
+            },
+            "actual": {
+              "currency": "RUB",
+              "amount": 9287,
+              "denominator": 1
+            },
+            "old": null,
+            "viewOptions": {
+              "priceFrom": true,
+              "crossPrice": false,
+              "useDiscount": false,
+              "discountPercent": 10
+            },
+            "hasLoyalty": true
+          },
+          "itemId": "19000241259",
+          "mainVariantItemId": "19000241259",
+          "name": "Essential",
+          "productType": "Туалетная вода",
+          "type": "Product",
+          "brand": "Lacoste",
+          "imageUrls": [
+            {
+              "url": "https://cdn-01.goldapple.ru/p/p/19000241259/web/696d674d61696e566572746963616c5f62626466373562353035653034383135383866646636663236666362396661378df13ba587dcb37${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://cdn-01.goldapple.ru/p/p/19000241259/web/696d6741646431566572746963616c5f34663864373331633631323334613339383336373632383533613238656261318df13ba61db0dd0${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://cdn-01.goldapple.ru/p/p/19000241259/web/696d6741646432566572746963616c5f63333135346364303561663034326264623231326532343434313262383666398df217899b1b577${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://cdn-01.goldapple.ru/p/p/19000241259/web/696d6741646433566572746963616c5f31316634306266663838333834643930393863313735663636383336663434648df13ba7037616b${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            }
+          ],
+          "favourite": false,
+          "attributes": {
+            "units": {
+              "count": 2,
+              "values": [
+                "75",
+                "125"
+              ],
+              "currentUnitValue": "125",
+              "name": "мл"
+            },
+            "colors": {
+              "count": 0,
+              "values": [],
+              "name": ""
+            }
+          },
+          "labels": [],
+          "isAdult": false,
+          "inStock": true,
+          "url": "/19000241259-essential",
+          "configurable": true,
+          "needOnlineConsultation": false,
+          "availableInCountry": true,
+          "reviews": {
+            "rating": 4.7,
+            "reviewsCount": 64
+          },
+          "beautiesPrelaunch": false,
+          "hasSubscription": false,
+          "scope": "product",
+          "promocode": {
+            "displayCode": "ПЯТНИЦА",
+            "profit": "до −25%"
+          }
+        }
+      },
+      {
+        "cardType": "product",
+        "cardSizeScreen": {
+          "fullhd": "L",
+          "tablet": "M",
+          "mobile": "L"
+        },
+        "product": {
+          "price": {
+            "regular": {
+              "currency": "RUB",
+              "amount": 25575,
+              "denominator": 1
+            },
+            "loyalty": {
+              "currency": "RUB",
+              "amount": 23017,
+              "denominator": 1
+            },
+            "actual": {
+              "currency": "RUB",
+              "amount": 23017,
+              "denominator": 1
+            },
+            "old": null,
+            "viewOptions": {
+              "priceFrom": true,
+              "crossPrice": false,
+              "useDiscount": false,
+              "discountPercent": 10
+            },
+            "hasLoyalty": true
+          },
+          "itemId": "19000291065",
+          "mainVariantItemId": "19000291065",
+          "name": "Fanfarone Italiano",
+          "productType": "Парфюмерная вода",
+          "type": "Product",
+          "brand": "State Of Mind",
+          "imageUrls": [
+            {
+              "url": "https://ccdn.goldapple.ru/p/p/19000291065/web/696d674d61696e566572746963616c5f36306331626537366231393034646263623366323438303239396137323534618df10509f69a44b${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://ccdn.goldapple.ru/p/p/19000291065/web/696d6741646431566572746963616c5f66383165613332396665633834396239393738383263613539343931306136618df1050a82e7f8c${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://ccdn.goldapple.ru/p/p/19000291065/web/696d6741646432566572746963616c5f61373564316233316630303034353135396538383563326161323930653337398df1050afc09c67${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://ccdn.goldapple.ru/p/p/19000291065/web/696d6741646433566572746963616c5f66396434346234616531356634373063616264383263336333303239303635338df1050b75fb81e${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            }
+          ],
+          "favourite": false,
+          "attributes": {
+            "units": {
+              "count": 1,
+              "values": [
+                "100"
+              ],
+              "currentUnitValue": "100",
+              "name": "мл"
+            },
+            "colors": {
+              "count": 0,
+              "values": [],
+              "name": ""
+            }
+          },
+          "labels": [],
+          "isAdult": false,
+          "inStock": true,
+          "url": "/19000291065-fanfarone-italiano",
+          "configurable": false,
+          "needOnlineConsultation": false,
+          "availableInCountry": true,
+          "reviews": {
+            "rating": 4.1,
+            "reviewsCount": 32
+          },
+          "beautiesPrelaunch": false,
+          "hasSubscription": false,
+          "scope": "product",
+          "promocode": {
+            "displayCode": "ПЯТНИЦА",
+            "profit": "до −25%"
+          }
+        }
+      },
+      {
+        "cardType": "product",
+        "cardSizeScreen": {
+          "fullhd": "S",
+          "tablet": "S",
+          "mobile": "S"
+        },
+        "product": {
+          "price": {
+            "regular": {
+              "currency": "RUB",
+              "amount": 35900,
+              "denominator": 1
+            },
+            "loyalty": {
+              "currency": "RUB",
+              "amount": 32310,
+              "denominator": 1
+            },
+            "actual": {
+              "currency": "RUB",
+              "amount": 32310,
+              "denominator": 1
+            },
+            "old": null,
+            "viewOptions": {
+              "priceFrom": true,
+              "crossPrice": false,
+              "useDiscount": false,
+              "discountPercent": 10
+            },
+            "hasLoyalty": true
+          },
+          "itemId": "19000487596",
+          "mainVariantItemId": "19000487596",
+          "name": "MASCULINE RE-EDITION 1999",
+          "productType": "парфюмерная вода",
+          "type": "Product",
+          "brand": "Dolce & Gabbana",
+          "imageUrls": [
+            {
+              "url": "https://cdn-01.goldapple.ru/p/p/19000487596/web/696d674d61696e566572746963616c5f32346131303631656437323834336234383565343839306430393462636464658df152be6070f03${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://cdn-01.goldapple.ru/p/p/19000487596/web/696d6741646431566572746963616c5f33336562373462643765393134373030393731323031643561323732323466358df152bedfbb92c${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://cdn-01.goldapple.ru/p/p/19000487596/web/696d6741646432566572746963616c5f39333366396135396564353034656334396539346638363237326465346437328df152bf51e0be9${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://cdn-01.goldapple.ru/p/p/19000487596/web/696d6741646433566572746963616c5f63373832393965323866303034383832613832356566656661386263346639308df152bfd030232${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            }
+          ],
+          "favourite": false,
+          "attributes": {
+            "units": {
+              "count": 1,
+              "values": [
+                "100"
+              ],
+              "currentUnitValue": "100",
+              "name": "мл"
+            },
+            "colors": {
+              "count": 0,
+              "values": [],
+              "name": ""
+            }
+          },
+          "labels": [],
+          "isAdult": false,
+          "inStock": true,
+          "url": "/19000487596-dolce-gabbana-masculine-re-edition-1999",
+          "configurable": false,
+          "needOnlineConsultation": false,
+          "availableInCountry": true,
+          "reviews": {
+            "rating": 5,
+            "reviewsCount": 2
+          },
+          "beautiesPrelaunch": false,
+          "hasSubscription": false,
+          "shortVideos": [
+            {
+              "videoUrl": {
+                "url": "https://vcdn.goldapple.ru/p/p/19000487596/s/6abd13b34946739f5309c9d3${screen}.${format}",
+                "format": [
+                  "mp4"
+                ],
+                "screen": [
+                  "fullhd",
+                  "tablet",
+                  "mobile"
+                ]
+              },
+              "videoThumbnail": {
+                "url": "https://cdn-01.goldapple.ru/p/p/19000487596/video/s/6abd13b34946739f5309c9d4${screen}.${format}",
+                "format": [
+                  "webp",
+                  "jpg"
+                ],
+                "screen": [
+                  "fullhd",
+                  "tablet",
+                  "mobile"
+                ]
+              },
+              "position": 0
+            }
+          ],
+          "dolyame": [
+            {
+              "amount": 8975,
+              "currency": "RUB",
+              "denominator": 1
+            },
+            {
+              "amount": 8975,
+              "currency": "RUB",
+              "denominator": 1
+            },
+            {
+              "amount": 8975,
+              "currency": "RUB",
+              "denominator": 1
+            },
+            {
+              "amount": 8975,
+              "currency": "RUB",
+              "denominator": 1
+            }
+          ],
+          "scope": "product"
+        }
+      },
+      {
+        "cardType": "product",
+        "cardSizeScreen": {
+          "fullhd": "S",
+          "tablet": "S",
+          "mobile": "S"
+        },
+        "product": {
+          "price": {
+            "regular": {
+              "currency": "RUB",
+              "amount": 42000,
+              "denominator": 1
+            },
+            "discount": {
+              "currency": "RUB",
+              "amount": 31500,
+              "denominator": 1
+            },
+            "actual": {
+              "currency": "RUB",
+              "amount": 31500,
+              "denominator": 1
+            },
+            "old": {
+              "currency": "RUB",
+              "amount": 42000,
+              "denominator": 1
+            },
+            "viewOptions": {
+              "priceFrom": true,
+              "crossPrice": false,
+              "useDiscount": false,
+              "discountPercent": 25
+            },
+            "hasLoyalty": false
+          },
+          "itemId": "19000432754",
+          "mainVariantItemId": "19000432754",
+          "name": "Dazzling girls",
+          "productType": "Парфюмерная вода",
+          "type": "Product",
+          "brand": "HFC",
+          "imageUrls": [
+            {
+              "url": "https://ccdn.goldapple.ru/p/p/19000432754/web/696d674d61696e566572746963616c5f36373462323135653035386134393063626365373663666239353138346465618df11a0133a924c${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://ccdn.goldapple.ru/p/p/19000432754/web/696d6741646431566572746963616c5f35316131666564633031323934616335613233616164386336653666353436368df11a01bfff280${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            }
+          ],
+          "favourite": false,
+          "attributes": {
+            "units": {
+              "count": 1,
+              "values": [
+                "75"
+              ],
+              "currentUnitValue": "75",
+              "name": "мл"
+            },
+            "colors": {
+              "count": 0,
+              "values": [],
+              "name": ""
+            }
+          },
+          "labels": [
+            {
+              "id": "hit",
+              "group": "standard",
+              "resource": {
+                "resourceUrl": {
+                  "url": "https://pcdn.goldapple.ru/p/sl/5374616e646172645f686974/6c6162656c3634633238366566316131666231663031383937323134338db8eb27234c6d8.png",
+                  "format": [],
+                  "screen": []
+                },
+                "resourceType": "image"
+              }
+            }
+          ],
+          "isAdult": false,
+          "inStock": true,
+          "url": "/19000432754-dazzling-girls",
+          "configurable": false,
+          "needOnlineConsultation": false,
+          "availableInCountry": true,
+          "reviews": {
+            "rating": 4.7,
+            "reviewsCount": 38
+          },
+          "beautiesPrelaunch": false,
+          "hasSubscription": false,
+          "dolyame": [
+            {
+              "amount": 10500,
+              "currency": "RUB",
+              "denominator": 1
+            },
+            {
+              "amount": 10500,
+              "currency": "RUB",
+              "denominator": 1
+            },
+            {
+              "amount": 10500,
+              "currency": "RUB",
+              "denominator": 1
+            },
+            {
+              "amount": 10500,
+              "currency": "RUB",
+              "denominator": 1
+            }
+          ],
+          "scope": "product"
+        }
+      },
+      {
+        "cardType": "product",
+        "cardSizeScreen": {
+          "fullhd": "S",
+          "tablet": "S",
+          "mobile": "S"
+        },
+        "product": {
+          "price": {
+            "regular": {
+              "currency": "RUB",
+              "amount": 7000,
+              "denominator": 1
+            },
+            "loyalty": {
+              "currency": "RUB",
+              "amount": 6300,
+              "denominator": 1
+            },
+            "actual": {
+              "currency": "RUB",
+              "amount": 6300,
+              "denominator": 1
+            },
+            "old": null,
+            "viewOptions": {
+              "priceFrom": true,
+              "crossPrice": false,
+              "useDiscount": false,
+              "discountPercent": 10
+            },
+            "hasLoyalty": true
+          },
+          "itemId": "19000257718",
+          "mainVariantItemId": "19000257718",
+          "name": "Imagine me",
+          "productType": "Парфюмерная вода",
+          "type": "Product",
+          "brand": "FOR ME by gold apple",
+          "imageUrls": [
+            {
+              "url": "https://cdn-01.goldapple.ru/p/p/19000257718/web/696d674d61696e566572746963616c5f65373633646637333637303934323162626138363061366665393762386639648df1036efa75d5f${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://cdn-01.goldapple.ru/p/p/19000257718/web/696d6741646431566572746963616c5f36663430343439393436653134656433616261316261653737336261353634398df1036f776bf6a${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://cdn-01.goldapple.ru/p/p/19000257718/web/696d6741646432566572746963616c5f61363035343135633263373434343161623131323561306338373039663866358df1036fd27e3fc${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://cdn-01.goldapple.ru/p/p/19000257718/web/696d6741646433566572746963616c5f64666463383731373566663834623761623862633731353334366432353164328df103703da874b${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            }
+          ],
+          "favourite": false,
+          "attributes": {
+            "units": {
+              "count": 1,
+              "values": [
+                "100"
+              ],
+              "currentUnitValue": "100",
+              "name": "мл"
+            },
+            "colors": {
+              "count": 0,
+              "values": [],
+              "name": ""
+            }
+          },
+          "labels": [
+            {
+              "id": "hit",
+              "group": "standard",
+              "resource": {
+                "resourceUrl": {
+                  "url": "https://pcdn.goldapple.ru/p/sl/5374616e646172645f686974/6c6162656c3634633238366566316131666231663031383937323134338db8eb27234c6d8.png",
+                  "format": [],
+                  "screen": []
+                },
+                "resourceType": "image"
+              }
+            },
+            {
+              "id": "exclusive",
+              "group": "standard",
+              "resource": {
+                "resourceUrl": {
+                  "url": "https://pcdn.goldapple.ru/p/sl/5374616e646172645f6578636c7573697665/6c6162656c3634643635626533383633393863663730326431376330618db9a848bfd71f5.png",
+                  "format": [],
+                  "screen": []
+                },
+                "resourceType": "image"
+              }
+            }
+          ],
+          "isAdult": false,
+          "inStock": true,
+          "url": "/19000257718-imagine-me",
+          "configurable": false,
+          "needOnlineConsultation": false,
+          "availableInCountry": true,
+          "reviews": {
+            "rating": 4.6,
+            "reviewsCount": 268
+          },
+          "beautiesPrelaunch": false,
+          "hasSubscription": false,
+          "shortVideos": [
+            {
+              "videoUrl": {
+                "url": "https://vcdn.goldapple.ru/p/p/19000257718/s/6abc26668f117ae450160cbe${screen}.${format}",
+                "format": [
+                  "mp4"
+                ],
+                "screen": [
+                  "fullhd",
+                  "tablet",
+                  "mobile"
+                ]
+              },
+              "videoThumbnail": {
+                "url": "https://cdn-01.goldapple.ru/p/p/19000257718/video/s/6abc26668f117ae450160cbf${screen}.${format}",
+                "format": [
+                  "webp",
+                  "jpg"
+                ],
+                "screen": [
+                  "fullhd",
+                  "tablet",
+                  "mobile"
+                ]
+              },
+              "position": 0
+            }
+          ],
+          "scope": "product",
+          "promocode": {
+            "displayCode": "ПЯТНИЦА",
+            "profit": "до −25%"
+          }
+        }
+      },
+      {
+        "cardType": "product",
+        "cardSizeScreen": {
+          "fullhd": "S",
+          "tablet": "S",
+          "mobile": "S"
+        },
+        "product": {
+          "price": {
+            "regular": {
+              "currency": "RUB",
+              "amount": 2790,
+              "denominator": 1
+            },
+            "discount": {
+              "currency": "RUB",
+              "amount": 2371,
+              "denominator": 1
+            },
+            "actual": {
+              "currency": "RUB",
+              "amount": 2371,
+              "denominator": 1
+            },
+            "old": {
+              "currency": "RUB",
+              "amount": 2790,
+              "denominator": 1
+            },
+            "viewOptions": {
+              "priceFrom": true,
+              "crossPrice": false,
+              "useDiscount": false,
+              "discountPercent": 15
+            },
+            "hasLoyalty": false
+          },
+          "itemId": "19000406805",
+          "mainVariantItemId": "19000406805",
+          "name": "Amberwood, Vanilla, Davana",
+          "productType": "Духи концентрированные",
+          "type": "Product",
+          "brand": "Zielinski & Rozen",
+          "imageUrls": [
+            {
+              "url": "https://ccdn.goldapple.ru/p/p/19000406805/web/696d674d61696e566572746963616c5f34646163323139393332313134663733386562666630393335363062626334368df14d53f02491e${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://ccdn.goldapple.ru/p/p/19000406805/web/696d6741646431566572746963616c5f33613862383131306236356534326538393934333066623164623533383561398df14d54829f08d${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://ccdn.goldapple.ru/p/p/19000406805/web/696d6741646432566572746963616c5f62383961313266613531343434363637623733373561353538313164616638668df14d54f5bec80${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://ccdn.goldapple.ru/p/p/19000406805/web/696d6741646433566572746963616c5f31663564313232643661333334393334623732663364666235396230623162308df14d55751f158${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            }
+          ],
+          "favourite": false,
+          "attributes": {
+            "units": {
+              "count": 1,
+              "values": [
+                "10"
+              ],
+              "currentUnitValue": "10",
+              "name": "мл"
+            },
+            "colors": {
+              "count": 0,
+              "values": [],
+              "name": ""
+            }
+          },
+          "labels": [
+            {
+              "id": "discount",
+              "group": "standard",
+              "backgroundColor": "#1a1919",
+              "text": "15%",
+              "textColor": "#d8f913",
+              "textGravity": [
+                "bottom",
+                "middle"
+              ]
+            },
+            {
+              "id": "hit",
+              "group": "standard",
+              "resource": {
+                "resourceUrl": {
+                  "url": "https://pcdn.goldapple.ru/p/sl/5374616e646172645f686974/6c6162656c3634633238366566316131666231663031383937323134338db8eb27234c6d8.png",
+                  "format": [],
+                  "screen": []
+                },
+                "resourceType": "image"
+              }
+            }
+          ],
+          "isAdult": false,
+          "inStock": true,
+          "url": "/19000406805-amberwood-vanilla-davana",
+          "configurable": false,
+          "needOnlineConsultation": false,
+          "availableInCountry": true,
+          "reviews": {
+            "rating": 4.9,
+            "reviewsCount": 4034
+          },
+          "beautiesPrelaunch": false,
+          "hasSubscription": false,
+          "dolyame": [
+            {
+              "amount": 697,
+              "currency": "RUB",
+              "denominator": 1
+            },
+            {
+              "amount": 697,
+              "currency": "RUB",
+              "denominator": 1
+            },
+            {
+              "amount": 697,
+              "currency": "RUB",
+              "denominator": 1
+            },
+            {
+              "amount": 699,
+              "currency": "RUB",
+              "denominator": 1
+            }
+          ],
+          "scope": "product"
+        }
+      },
+      {
+        "cardType": "product",
+        "cardSizeScreen": {
+          "fullhd": "M",
+          "tablet": "M",
+          "mobile": "M"
+        },
+        "product": {
+          "price": {
+            "regular": {
+              "currency": "RUB",
+              "amount": 10131,
+              "denominator": 1
+            },
+            "loyalty": {
+              "currency": "RUB",
+              "amount": 9117,
+              "denominator": 1
+            },
+            "actual": {
+              "currency": "RUB",
+              "amount": 9117,
+              "denominator": 1
+            },
+            "old": null,
+            "viewOptions": {
+              "priceFrom": true,
+              "crossPrice": false,
+              "useDiscount": false,
+              "discountPercent": 10
+            },
+            "hasLoyalty": true
+          },
+          "itemId": "19000357465",
+          "mainVariantItemId": "19000357465",
+          "name": "ALCHIMIE celeste",
+          "productType": "Парфюмерная эссенция",
+          "type": "Product",
+          "brand": "ANTINOMIE",
+          "imageUrls": [
+            {
+              "url": "https://ccdn.goldapple.ru/p/p/19000357465/web/696d674d61696e566572746963616c5f61346538613938646134666434303333386336336439323032306136376539378df1453aeceae82${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://ccdn.goldapple.ru/p/p/19000357465/web/696d6741646431566572746963616c5f64623431303337333739393534316265383164636563633238323834343362618df1453b7565481${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://ccdn.goldapple.ru/p/p/19000357465/web/696d6741646432566572746963616c5f64663839303766323165373934306439613066396662323563666261306532668df1453bf333dad${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://ccdn.goldapple.ru/p/p/19000357465/web/696d6741646433566572746963616c5f36366462306535393338373834306263623938623164633530393533373138668df1453c78edb97${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            }
+          ],
+          "favourite": false,
+          "attributes": {
+            "units": {
+              "count": 1,
+              "values": [
+                "30"
+              ],
+              "currentUnitValue": "30",
+              "name": "мл"
+            },
+            "colors": {
+              "count": 0,
+              "values": [],
+              "name": ""
+            }
+          },
+          "labels": [],
+          "isAdult": false,
+          "inStock": true,
+          "url": "/19000357465-alchimie-celeste",
+          "configurable": false,
+          "needOnlineConsultation": false,
+          "availableInCountry": true,
+          "reviews": {
+            "rating": 4.5,
+            "reviewsCount": 13
+          },
+          "beautiesPrelaunch": false,
+          "hasSubscription": false,
+          "shortVideos": [
+            {
+              "videoUrl": {
+                "url": "https://vcdn.goldapple.ru/p/p/19000357465/s/6abce9b35e202da5aa33ddcb${screen}.${format}",
+                "format": [
+                  "mp4"
+                ],
+                "screen": [
+                  "fullhd",
+                  "tablet",
+                  "mobile"
+                ]
+              },
+              "videoThumbnail": {
+                "url": "https://ccdn.goldapple.ru/p/p/19000357465/video/s/6abce9b35e202da5aa33ddcc${screen}.${format}",
+                "format": [
+                  "webp",
+                  "jpg"
+                ],
+                "screen": [
+                  "fullhd",
+                  "tablet",
+                  "mobile"
+                ]
+              },
+              "position": 0
+            }
+          ],
+          "scope": "product",
+          "promocode": {
+            "displayCode": "ПЯТНИЦА",
+            "profit": "до −25%"
+          }
+        }
+      },
+      {
+        "cardType": "product",
+        "cardSizeScreen": {
+          "fullhd": "S",
+          "tablet": "S",
+          "mobile": "S"
+        },
+        "product": {
+          "price": {
+            "regular": {
+              "currency": "RUB",
+              "amount": 32500,
+              "denominator": 1
+            },
+            "loyalty": {
+              "currency": "RUB",
+              "amount": 29250,
+              "denominator": 1
+            },
+            "actual": {
+              "currency": "RUB",
+              "amount": 29250,
+              "denominator": 1
+            },
+            "old": null,
+            "viewOptions": {
+              "priceFrom": true,
+              "crossPrice": false,
+              "useDiscount": false,
+              "discountPercent": 10
+            },
+            "hasLoyalty": true
+          },
+          "itemId": "19000505593",
+          "mainVariantItemId": "19000505593",
+          "name": "RICORDO",
+          "productType": "Духи",
+          "type": "Product",
+          "brand": "BRUNELLO CUCINELLI",
+          "imageUrls": [
+            {
+              "url": "https://cdn-01.goldapple.ru/p/p/19000505593/web/696d674d61696e566572746963616c5f39646330303965303535616434646330386664333764353531643132313866388df244c5ea9aff7${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://cdn-01.goldapple.ru/p/p/19000505593/web/696d6741646431566572746963616c5f36313563396165313533653134383963623466666463326165383861663334318df244c617fde40${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            }
+          ],
+          "favourite": false,
+          "attributes": {
+            "units": {
+              "count": 1,
+              "values": [
+                "100"
+              ],
+              "currentUnitValue": "100",
+              "name": "мл"
+            },
+            "colors": {
+              "count": 0,
+              "values": [],
+              "name": ""
+            }
+          },
+          "labels": [
+            {
+              "id": "new GA",
+              "group": "standard",
+              "resource": {
+                "resourceUrl": {
+                  "url": "https://pcdn.goldapple.ru/p/sl/5374616e646172645f6e6577204741/6c6162656c3662303663306164343735303030373238656562643134388df4ae3d723e176.png",
+                  "format": [],
+                  "screen": []
+                },
+                "resourceType": "image"
+              }
+            }
+          ],
+          "isAdult": false,
+          "inStock": true,
+          "url": "/19000505593-brunello-cucinelli-ricordo",
+          "configurable": false,
+          "needOnlineConsultation": false,
+          "availableInCountry": true,
+          "reviews": {
+            "rating": 5,
+            "reviewsCount": 2
+          },
+          "beautiesPrelaunch": false,
+          "hasSubscription": false,
+          "dolyame": [
+            {
+              "amount": 8125,
+              "currency": "RUB",
+              "denominator": 1
+            },
+            {
+              "amount": 8125,
+              "currency": "RUB",
+              "denominator": 1
+            },
+            {
+              "amount": 8125,
+              "currency": "RUB",
+              "denominator": 1
+            },
+            {
+              "amount": 8125,
+              "currency": "RUB",
+              "denominator": 1
+            }
+          ],
+          "scope": "product"
+        }
+      },
+      {
+        "cardType": "product",
+        "cardSizeScreen": {
+          "fullhd": "S",
+          "tablet": "S",
+          "mobile": "S"
+        },
+        "product": {
+          "price": {
+            "regular": {
+              "currency": "RUB",
+              "amount": 3020,
+              "denominator": 1
+            },
+            "loyalty": {
+              "currency": "RUB",
+              "amount": 2718,
+              "denominator": 1
+            },
+            "actual": {
+              "currency": "RUB",
+              "amount": 2718,
+              "denominator": 1
+            },
+            "old": null,
+            "viewOptions": {
+              "priceFrom": true,
+              "crossPrice": false,
+              "useDiscount": false,
+              "discountPercent": 10
+            },
+            "hasLoyalty": true
+          },
+          "itemId": "19000427686",
+          "mainVariantItemId": "19000427686",
+          "name": "Velvet iris",
+          "productType": "Парфюмерная вода",
+          "type": "Product",
+          "brand": "ESSENTIAL PARFUMS PARIS",
+          "imageUrls": [
+            {
+              "url": "https://cdn-01.goldapple.ru/p/p/19000427686/web/696d674d61696e566572746963616c5f35313535323431626662656434393665613565663832313138303330363566658df0e8b802b55ea${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://cdn-01.goldapple.ru/p/p/19000427686/web/696d6741646431566572746963616c5f31333835626435353361646434363531613433396232623933613132336465348df1b384418d12f${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://cdn-01.goldapple.ru/p/p/19000427686/web/696d6741646432566572746963616c5f65653330333163313031663734663135623933623862613564313563316634398df0e8b864b5013${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://cdn-01.goldapple.ru/p/p/19000427686/web/696d6741646433566572746963616c5f39393465626266376362613334316461396462646438643632376136383235378df0e8b8ae4e629${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            }
+          ],
+          "favourite": false,
+          "attributes": {
+            "units": {
+              "count": 1,
+              "values": [
+                "10"
+              ],
+              "currentUnitValue": "10",
+              "name": "мл"
+            },
+            "colors": {
+              "count": 0,
+              "values": [],
+              "name": ""
+            }
+          },
+          "labels": [
+            {
+              "id": "hit",
+              "group": "standard",
+              "resource": {
+                "resourceUrl": {
+                  "url": "https://pcdn.goldapple.ru/p/sl/5374616e646172645f686974/6c6162656c3634633238366566316131666231663031383937323134338db8eb27234c6d8.png",
+                  "format": [],
+                  "screen": []
+                },
+                "resourceType": "image"
+              }
+            }
+          ],
+          "isAdult": false,
+          "inStock": true,
+          "url": "/19000427686-velvet-iris",
+          "configurable": false,
+          "needOnlineConsultation": false,
+          "availableInCountry": true,
+          "reviews": {
+            "rating": 4.5,
+            "reviewsCount": 151
+          },
+          "beautiesPrelaunch": false,
+          "hasSubscription": false,
+          "shortVideos": [
+            {
+              "videoUrl": {
+                "url": "https://vcdn.goldapple.ru/p/p/19000427686/s/6abc62b53702efec30ffd460${screen}.${format}",
+                "format": [
+                  "mp4"
+                ],
+                "screen": [
+                  "fullhd",
+                  "tablet",
+                  "mobile"
+                ]
+              },
+              "videoThumbnail": {
+                "url": "https://cdn-01.goldapple.ru/p/p/19000427686/video/s/6abc62b53702efec30ffd461${screen}.${format}",
+                "format": [
+                  "webp",
+                  "jpg"
+                ],
+                "screen": [
+                  "fullhd",
+                  "tablet",
+                  "mobile"
+                ]
+              },
+              "position": 0
+            }
+          ],
+          "dolyame": [
+            {
+              "amount": 755,
+              "currency": "RUB",
+              "denominator": 1
+            },
+            {
+              "amount": 755,
+              "currency": "RUB",
+              "denominator": 1
+            },
+            {
+              "amount": 755,
+              "currency": "RUB",
+              "denominator": 1
+            },
+            {
+              "amount": 755,
+              "currency": "RUB",
+              "denominator": 1
+            }
+          ],
+          "scope": "product"
+        }
+      },
+      {
+        "cardType": "product",
+        "cardSizeScreen": {
+          "fullhd": "S",
+          "tablet": "S",
+          "mobile": "S"
+        },
+        "product": {
+          "price": {
+            "regular": {
+              "currency": "RUB",
+              "amount": 2417,
+              "denominator": 1
+            },
+            "discount": {
+              "currency": "RUB",
+              "amount": 1208,
+              "denominator": 1
+            },
+            "actual": {
+              "currency": "RUB",
+              "amount": 1208,
+              "denominator": 1
+            },
+            "old": {
+              "currency": "RUB",
+              "amount": 2417,
+              "denominator": 1
+            },
+            "viewOptions": {
+              "priceFrom": true,
+              "crossPrice": false,
+              "useDiscount": false,
+              "discountPercent": 50
+            },
+            "hasLoyalty": false
+          },
+          "itemId": "19000023190",
+          "mainVariantItemId": "19000023190",
+          "name": "Pure Man",
+          "productType": "Туалетная вода",
+          "type": "Product",
+          "brand": "Bruno Banani",
+          "imageUrls": [
+            {
+              "url": "https://cdn-01.goldapple.ru/p/p/19000023190/web/696d674d61696e566572746963616c5f30386165636165653262346334383835613561303164316364643930626165618df13c812a5ec35${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://cdn-01.goldapple.ru/p/p/19000023190/web/696d6741646431566572746963616c5f31623138353664636436623734643334623466613439343031333761626139638df13c81a135da2${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://cdn-01.goldapple.ru/p/p/19000023190/web/696d6741646432566572746963616c5f38393437393365383231643734626164383066343736343766393830356336338df21893f3d8cdf${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://cdn-01.goldapple.ru/p/p/19000023190/web/696d6741646433566572746963616c5f31373031623531633231333034366665386464653535326235356361616633388df13c8289157d5${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            }
+          ],
+          "favourite": false,
+          "attributes": {
+            "units": {
+              "count": 2,
+              "values": [
+                "30",
+                "50"
+              ],
+              "currentUnitValue": "50",
+              "name": "мл"
+            },
+            "colors": {
+              "count": 0,
+              "values": [],
+              "name": ""
+            }
+          },
+          "labels": [
+            {
+              "id": "discount",
+              "group": "standard",
+              "backgroundColor": "#1a1919",
+              "text": "50%",
+              "textColor": "#d8f913",
+              "textGravity": [
+                "bottom",
+                "middle"
+              ]
+            }
+          ],
+          "isAdult": false,
+          "inStock": true,
+          "url": "/19000023190-pure-man",
+          "configurable": true,
+          "needOnlineConsultation": false,
+          "availableInCountry": true,
+          "reviews": {
+            "rating": 4.8,
+            "reviewsCount": 40
+          },
+          "beautiesPrelaunch": false,
+          "hasSubscription": false,
+          "dolyame": [
+            {
+              "amount": 604,
+              "currency": "RUB",
+              "denominator": 1
+            },
+            {
+              "amount": 604,
+              "currency": "RUB",
+              "denominator": 1
+            },
+            {
+              "amount": 604,
+              "currency": "RUB",
+              "denominator": 1
+            },
+            {
+              "amount": 605,
+              "currency": "RUB",
+              "denominator": 1
+            }
+          ],
+          "scope": "product"
+        }
+      },
+      {
+        "cardType": "product",
+        "cardSizeScreen": {
+          "fullhd": "S",
+          "tablet": "S",
+          "mobile": "S"
+        },
+        "product": {
+          "price": {
+            "regular": {
+              "currency": "RUB",
+              "amount": 28000,
+              "denominator": 1
+            },
+            "loyalty": {
+              "currency": "RUB",
+              "amount": 23800,
+              "denominator": 1
+            },
+            "actual": {
+              "currency": "RUB",
+              "amount": 23800,
+              "denominator": 1
+            },
+            "old": null,
+            "viewOptions": {
+              "priceFrom": true,
+              "crossPrice": false,
+              "useDiscount": false,
+              "discountPercent": 15
+            },
+            "hasLoyalty": true
+          },
+          "itemId": "19000327394",
+          "mainVariantItemId": "19000147643",
+          "name": "Valaya",
+          "productType": "Парфюмерная вода",
+          "type": "Product",
+          "brand": "Parfums de Marly",
+          "imageUrls": [
+            {
+              "url": "https://cdn-01.goldapple.ru/p/p/19000327394/web/696d674d61696e566572746963616c5f62663237333864636363633134663334613765393231396161656630346562358df142605bfa71b${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://cdn-01.goldapple.ru/p/p/19000327394/web/696d6741646431566572746963616c5f36343765613736623432623034373436386631643432356234646333666337618df14260d9d9bc9${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://cdn-01.goldapple.ru/p/p/19000327394/web/696d6741646432566572746963616c5f37363531356139316230623134663332386230356361323966346339616639368df14261511a68e${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            }
+          ],
+          "favourite": false,
+          "attributes": {
+            "units": {
+              "count": 2,
+              "values": [
+                "30",
+                "75"
+              ],
+              "currentUnitValue": "30",
+              "name": "мл"
+            },
+            "colors": {
+              "count": 0,
+              "values": [],
+              "name": ""
+            }
+          },
+          "labels": [
+            {
+              "id": "hit",
+              "group": "standard",
+              "resource": {
+                "resourceUrl": {
+                  "url": "https://pcdn.goldapple.ru/p/sl/5374616e646172645f686974/6c6162656c3634633238366566316131666231663031383937323134338db8eb27234c6d8.png",
+                  "format": [],
+                  "screen": []
+                },
+                "resourceType": "image"
+              }
+            }
+          ],
+          "isAdult": false,
+          "inStock": true,
+          "url": "/19000327394-valaya",
+          "configurable": true,
+          "needOnlineConsultation": false,
+          "availableInCountry": true,
+          "reviews": {
+            "rating": 4.9,
+            "reviewsCount": 280
+          },
+          "beautiesPrelaunch": false,
+          "hasSubscription": false,
+          "dolyame": [
+            {
+              "amount": 7000,
+              "currency": "RUB",
+              "denominator": 1
+            },
+            {
+              "amount": 7000,
+              "currency": "RUB",
+              "denominator": 1
+            },
+            {
+              "amount": 7000,
+              "currency": "RUB",
+              "denominator": 1
+            },
+            {
+              "amount": 7000,
+              "currency": "RUB",
+              "denominator": 1
+            }
+          ],
+          "scope": "product"
+        }
+      },
+      {
+        "cardType": "product",
+        "cardSizeScreen": {
+          "fullhd": "S",
+          "tablet": "S",
+          "mobile": "S"
+        },
+        "product": {
+          "price": {
+            "regular": {
+              "currency": "RUB",
+              "amount": 9665,
+              "denominator": 1
+            },
+            "loyalty": {
+              "currency": "RUB",
+              "amount": 8698,
+              "denominator": 1
+            },
+            "actual": {
+              "currency": "RUB",
+              "amount": 8698,
+              "denominator": 1
+            },
+            "old": null,
+            "viewOptions": {
+              "priceFrom": true,
+              "crossPrice": false,
+              "useDiscount": false,
+              "discountPercent": 10
+            },
+            "hasLoyalty": true
+          },
+          "itemId": "19000118959",
+          "mainVariantItemId": "19000118959",
+          "name": "MIDNIGHT HOUR",
+          "productType": "Парфюмерная вода",
+          "type": "Product",
+          "brand": "BANANA REPUBLIC",
+          "imageUrls": [
+            {
+              "url": "https://cdn-01.goldapple.ru/p/p/19000118959/web/696d674d61696e566572746963616c5f37363438313938313163326334363865626164373862323865633233376362638df103c3c10ca26${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://cdn-01.goldapple.ru/p/p/19000118959/web/696d6741646431566572746963616c5f32326230313032303562656234623466393736653066373738623962646133388df103c42588fd9${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://cdn-01.goldapple.ru/p/p/19000118959/web/696d6741646432566572746963616c5f63363162626462396565633334386364396364313463313033383964313034388df103c48d71069${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://cdn-01.goldapple.ru/p/p/19000118959/web/696d6741646433566572746963616c5f36343563656235313237323334616530626566333865383262653836643261308df103c4ff6ecba${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            }
+          ],
+          "favourite": false,
+          "attributes": {
+            "units": {
+              "count": 1,
+              "values": [
+                "75"
+              ],
+              "currentUnitValue": "75",
+              "name": "мл"
+            },
+            "colors": {
+              "count": 0,
+              "values": [],
+              "name": ""
+            }
+          },
+          "labels": [
+            {
+              "id": "hit",
+              "group": "standard",
+              "resource": {
+                "resourceUrl": {
+                  "url": "https://pcdn.goldapple.ru/p/sl/5374616e646172645f686974/6c6162656c3634633238366566316131666231663031383937323134338db8eb27234c6d8.png",
+                  "format": [],
+                  "screen": []
+                },
+                "resourceType": "image"
+              }
+            }
+          ],
+          "isAdult": false,
+          "inStock": true,
+          "url": "/19000118959-midnight-hour",
+          "configurable": false,
+          "needOnlineConsultation": false,
+          "availableInCountry": true,
+          "reviews": {
+            "rating": 4.7,
+            "reviewsCount": 193
+          },
+          "beautiesPrelaunch": false,
+          "hasSubscription": false,
+          "shortVideos": [
+            {
+              "videoUrl": {
+                "url": "https://vcdn.goldapple.ru/p/p/19000118959/s/6abbf8e7e45c78029c01ab05${screen}.${format}",
+                "format": [
+                  "mp4"
+                ],
+                "screen": [
+                  "fullhd",
+                  "tablet",
+                  "mobile"
+                ]
+              },
+              "videoThumbnail": {
+                "url": "https://cdn-01.goldapple.ru/p/p/19000118959/video/s/6abbf8e7e45c78029c01ab06${screen}.${format}",
+                "format": [
+                  "webp",
+                  "jpg"
+                ],
+                "screen": [
+                  "fullhd",
+                  "tablet",
+                  "mobile"
+                ]
+              },
+              "position": 0
+            }
+          ],
+          "scope": "product",
+          "promocode": {
+            "displayCode": "ПЯТНИЦА",
+            "profit": "до −25%"
+          }
+        }
+      },
+      {
+        "cardType": "product",
+        "cardSizeScreen": {
+          "fullhd": "S",
+          "tablet": "S",
+          "mobile": "S"
+        },
+        "product": {
+          "price": {
+            "regular": {
+              "currency": "RUB",
+              "amount": 2200,
+              "denominator": 1
+            },
+            "loyalty": {
+              "currency": "RUB",
+              "amount": 1980,
+              "denominator": 1
+            },
+            "actual": {
+              "currency": "RUB",
+              "amount": 1980,
+              "denominator": 1
+            },
+            "old": null,
+            "viewOptions": {
+              "priceFrom": true,
+              "crossPrice": false,
+              "useDiscount": false,
+              "discountPercent": 10
+            },
+            "hasLoyalty": true
+          },
+          "itemId": "19000439444",
+          "mainVariantItemId": "19000439444",
+          "name": "FIERY FIG 24.05",
+          "productType": "парфюмерная вода",
+          "type": "Product",
+          "brand": "Neydo",
+          "imageUrls": [
+            {
+              "url": "https://ccdn.goldapple.ru/p/p/19000439444/web/696d674d61696e566572746963616c5f38346663393737613665666434343832613832643965363939333762646435328df11a5182c724a${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://ccdn.goldapple.ru/p/p/19000439444/web/696d6741646431566572746963616c5f37373533356130646661353234373634623537633537336264353437336134328df11a520f58e89${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://ccdn.goldapple.ru/p/p/19000439444/web/696d6741646432566572746963616c5f36633833366663376661313734336465393036643735393436613939653333638df11a529066c9d${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://ccdn.goldapple.ru/p/p/19000439444/web/696d6741646433566572746963616c5f61343433353761346564616234333330393230373463373164373932663231648df11a530268cd0${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            },
+            {
+              "url": "https://ccdn.goldapple.ru/p/p/19000439444/web/696d6741646434566572746963616c5f65333138396462303531663334656634626131396235626634323765656165318df11a536fad829${screen}.${format}",
+              "format": [
+                "webp",
+                "jpg"
+              ],
+              "screen": [
+                "fullhd"
+              ]
+            }
+          ],
+          "favourite": false,
+          "attributes": {
+            "units": {
+              "count": 1,
+              "values": [
+                "12"
+              ],
+              "currentUnitValue": "12",
+              "name": "мл"
+            },
+            "colors": {
+              "count": 0,
+              "values": [],
+              "name": ""
+            }
+          },
+          "labels": [
+            {
+              "id": "new GA",
+              "group": "standard",
+              "resource": {
+                "resourceUrl": {
+                  "url": "https://pcdn.goldapple.ru/p/sl/5374616e646172645f6e6577204741/6c6162656c3662303663306164343735303030373238656562643134388df4ae3d723e176.png",
+                  "format": [],
+                  "screen": []
+                },
+                "resourceType": "image"
+              }
+            },
+            {
+              "id": "hit",
+              "group": "standard",
+              "resource": {
+                "resourceUrl": {
+                  "url": "https://pcdn.goldapple.ru/p/sl/5374616e646172645f686974/6c6162656c3634633238366566316131666231663031383937323134338db8eb27234c6d8.png",
+                  "format": [],
+                  "screen": []
+                },
+                "resourceType": "image"
+              }
+            }
+          ],
+          "isAdult": false,
+          "inStock": true,
+          "url": "/19000439444-neydo",
+          "configurable": false,
+          "needOnlineConsultation": false,
+          "availableInCountry": true,
+          "reviews": {
+            "rating": 4.4,
+            "reviewsCount": 20
+          },
+          "beautiesPrelaunch": false,
+          "hasSubscription": false,
+          "scope": "product",
+          "promocode": {
+            "displayCode": "ПЯТНИЦА",
+            "profit": "до −25%"
+          }
+        }
+      }
+    ]
+  }
+}

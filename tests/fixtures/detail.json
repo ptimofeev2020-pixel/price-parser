@@ -1,0 +1,343 @@
+{
+  "data": {
+    "id": "19000551469",
+    "itemId": "19000551469",
+    "name": "rose",
+    "mainVariantItemId": "19000551469",
+    "type": "Product",
+    "isAdult": false,
+    "configurable": false,
+    "brand": "La Sultane de Saba",
+    "brandUrl": "/brands/la-sultane-de-saba",
+    "productType": "парфюмерная вода",
+    "breadcrumbs": [
+      {
+        "text": "главная",
+        "href": "/"
+      },
+      {
+        "text": "новинки",
+        "href": "/novinki-ru"
+      },
+      {
+        "text": "новое у нас",
+        "href": "/novinki-ru/novoe-u-nas"
+      },
+      {
+        "text": "парфюмерия",
+        "href": "/novinki-ru/novoe-u-nas/parfjumerija"
+      }
+    ],
+    "brandCategoryId": 1000005584,
+    "categoryIds": [
+      1000000007,
+      1000005584,
+      1000154760
+    ],
+    "scope": "product",
+    "beautiesPrelaunch": false,
+    "brandZoneInfo": {
+      "isBrandZone": true,
+      "brandMainCategoryId": 1000005584
+    },
+    "productDescription": [
+      {
+        "type": "Description",
+        "value": "Description_0",
+        "text": "Описание",
+        "title": "LA SULTANE DE SABA rose",
+        "subtitle": "артикул: 19000551469",
+        "content": "<p>В лучезарной вспышке света, в самом сердце долины, бесконечно покрытой цветущими розами, рождается исключительный аромат.<br />\nНежный ветерок дрейфует по лепесткам, все еще поцелованным холодной утренней росой, оставляя на коже чистые, почти неземные эмоции.</p>\n<p>В этой новой парфюмерной воде La Sultane de Saba воплощает саму суть женственности: утонченную, сильную и незабываемую.</p>\n<p>Свежая, сияющая, почти ледяная роза в сердце аромата. Её звучание — чистое и современное. <br />\nХолодную прозрачность розы подчёркивают изысканные гурманские ноты мёда и карамели, которые придают аромату особую притягательность и создают эффект зависимости. <br />\nКремовый сандал и чувственная амбра усиливают контраст между звенящей прохладой лепестков и обволакивающим теплом шлейфа.</p>\n<p>Грани аромата: гурманский, амбровый, пудровый, фруктовый</p>\n<p>Верхние ноты: яблоко, личи, герань, ледяная груша<br />\nНоты сердца: фиалка, мед, лепестки розы<br />\nБазовые ноты: сандал, карамель, амбра</p>\n<p>La Sultane de Saba — это ремесленный французский бренд, в основе которого уникальные парфюмерные композиции, редкие натуральные ингредиенты и роскошные текстуры.</p>\n<p>Обращаем внимание, дизайн флакона может отличаться от фото в интернет-магазине.</p>",
+        "attributes": [
+          {
+            "key": "тип продукта",
+            "value": "парфюмерная вода"
+          },
+          {
+            "key": "для кого",
+            "value": "для женщин"
+          },
+          {
+            "key": "группа ароматов",
+            "value": "цветочные, гурманские, пудровые"
+          },
+          {
+            "key": "верхние ноты",
+            "value": "яблоко, личи, груша"
+          },
+          {
+            "key": "средние ноты",
+            "value": "роза, фиалка"
+          },
+          {
+            "key": "базовые ноты",
+            "value": "мёд, карамель, сандал, амбра"
+          },
+          {
+            "key": "объём",
+            "value": "100 мл"
+          }
+        ]
+      },
+      {
+        "type": "Text",
+        "value": "Text_1",
+        "text": "Применение",
+        "title": "",
+        "subtitle": "",
+        "content": "Нанесите на кожу, одежду или распылите в воздухе для равномерного распределения аромата. Избегайте попадания в глаза.\nПри попадании промойте глаза водой."
+      },
+      {
+        "type": "Text",
+        "value": "Text_2",
+        "text": "Состав",
+        "title": "",
+        "subtitle": "",
+        "content": "Alcohol Denat., Parfum, Aqua, Propylene Glycol, Citronellol, Geraniol, Geranyl Acetate, Pelargonium Graveolens Flower Oil, Pogostemon Cablin Oil, Citral, Linalool, Rose Ketones, Methyl 2-Octynoate, Beta-Caryophyllene, Benzyl Alcohol, Rosa Flower Oil, Rosa Flower Extract, Benzaldehyde."
+      },
+      {
+        "type": "Brand",
+        "value": "Brand_3",
+        "text": "Бренд",
+        "title": "La Sultane de Saba",
+        "subtitle": "Франция",
+        "content": "<p>Вся продукция La Sultane de Saba создается вручную и небольшими партиями по уникальным рецептам на основе натуральных растительных экстрактов и масел редких компонентов из самых экзотических уголков мира, с учетом всех европейских стандартов во Франции.  <br />\nУникальные Ароматы, обостряющие органы чувств - отличительная черта бренда, причем приятно удивляет их стойкость и шлейф, сравнимые с любимым парфюмом.  <br />\nLa Sultane de Saba делится древними секретами красоты манящего Востока, которые поистине наделяют женщин мистической соблазнительностью. Уникальное сочетание сенсорики, аромотерапии и редких натуральных ингредиентов в продуктах La Sultane de Saba позволяют с легкостью уйти от повседневных забот и создать поистине уникальный SPA уход у себя дома.</p>",
+        "links": [
+          {
+            "title": "Перейти в каталог бренда",
+            "url": "/brands/la-sultane-de-saba"
+          }
+        ]
+      },
+      {
+        "type": "Text",
+        "value": "Text_4",
+        "text": "Информация и документы",
+        "title": "",
+        "subtitle": "",
+        "content": "<p><strong>страна происхождения</strong><br />\nФранция</p>\n<p><strong>изготовитель</strong><br />\n65 rue Greneta 75002 Paris F</p>"
+      }
+    ],
+    "attributes": {
+      "units": {
+        "label": "объём",
+        "unit": "мл",
+        "options": [
+          {
+            "value": "100",
+            "text": "100",
+            "image": null,
+            "additionalParam": null
+          }
+        ]
+      }
+    },
+    "attributesSelectedDefault": {
+      "units": "100",
+      "colors": ""
+    },
+    "variants": [
+      {
+        "itemId": "19000551469",
+        "attributesValue": {
+          "units": "100",
+          "colors": ""
+        },
+        "imageUrls": [
+          {
+            "url": "https://ccdn.goldapple.ru/p/p/19000551469/web/696d674d61696e566572746963616c5f31643233666666623236363034633436383836386137353130373362383730638df28fa2e0a7844${screen}.${format}",
+            "format": [
+              "webp",
+              "jpg"
+            ],
+            "screen": [
+              "fullhd"
+            ]
+          },
+          {
+            "url": "https://ccdn.goldapple.ru/p/p/19000551469/web/696d6741646431566572746963616c5f36343936356638336233613634343231386239343465326131356631393935368df28fa36193e79${screen}.${format}",
+            "format": [
+              "webp",
+              "jpg"
+            ],
+            "screen": [
+              "fullhd"
+            ]
+          },
+          {
+            "url": "https://ccdn.goldapple.ru/p/p/19000551469/web/696d6741646432566572746963616c5f30616538346134646563656234386461393462303736663065343063303662658df28fa3bfb8466${screen}.${format}",
+            "format": [
+              "webp",
+              "jpg"
+            ],
+            "screen": [
+              "fullhd"
+            ]
+          },
+          {
+            "url": "https://ccdn.goldapple.ru/p/p/19000551469/web/696d6741646433566572746963616c5f32636338313336366537353534646530623335623961393063316532343139358df28fa40e5cfc9${screen}.${format}",
+            "format": [
+              "webp",
+              "jpg"
+            ],
+            "screen": [
+              "fullhd"
+            ]
+          },
+          {
+            "url": "https://ccdn.goldapple.ru/p/p/19000551469/web/696d6741646434566572746963616c5f30666337666461653131383534653438383634343038666666343234653661308df28fa4413909c${screen}.${format}",
+            "format": [
+              "webp",
+              "jpg"
+            ],
+            "screen": [
+              "fullhd"
+            ]
+          }
+        ],
+        "imageUrlsV2": [],
+        "url": "/19000551469-la-sultane-de-saba-rose",
+        "inStock": true,
+        "dolyameInfo": {
+          "minPrice": {
+            "currency": "RUB",
+            "amount": 1000,
+            "denominator": 1
+          },
+          "maxPrice": {
+            "currency": "RUB",
+            "amount": 70000,
+            "denominator": 1
+          },
+          "landingPageUrl": "https://goldapple.ru/bnpl?webview=1"
+        },
+        "dolyame": [
+          {
+            "currency": "RUB",
+            "amount": 5625,
+            "denominator": 1
+          },
+          {
+            "currency": "RUB",
+            "amount": 5625,
+            "denominator": 1
+          },
+          {
+            "currency": "RUB",
+            "amount": 5625,
+            "denominator": 1
+          },
+          {
+            "currency": "RUB",
+            "amount": 5625,
+            "denominator": 1
+          }
+        ],
+        "needOnlineConsultation": false,
+        "hasSubscription": false,
+        "price": {
+          "regular": {
+            "currency": "RUB",
+            "amount": 22500,
+            "denominator": 1
+          },
+          "loyalty": {
+            "currency": "RUB",
+            "amount": 20250,
+            "denominator": 1
+          },
+          "actual": {
+            "currency": "RUB",
+            "amount": 22500,
+            "denominator": 1
+          },
+          "old": {
+            "currency": "RUB",
+            "amount": 20250,
+            "denominator": 1
+          },
+          "viewOptions": {
+            "priceFrom": false,
+            "crossPrice": true,
+            "useDiscount": false,
+            "discountPercent": 10,
+            "type": "bestLoyalty"
+          }
+        },
+        "name": "rose",
+        "productBonuses": {
+          "bonuses": {
+            "total": {
+              "value": {
+                "amount": 202,
+                "denominator": 1,
+                "currency": "",
+                "decimalSeparator": ",",
+                "groupingSeparator": ""
+              }
+            }
+          },
+          "beauties": {
+            "value": {
+              "amount": 202,
+              "denominator": 1,
+              "currency": "BEAUTIES",
+              "decimalSeparator": "",
+              "groupingSeparator": ""
+            }
+          }
+        },
+        "labels": [
+          {
+            "id": "new GA",
+            "group": "standard",
+            "resource": {
+              "resourceUrl": {
+                "url": "https://pcdn.goldapple.ru/p/sl/5374616e646172645f6e6577204741/6c6162656c3662303663306164343735303030373238656562643134368df4ae3d6ee49cf.png",
+                "format": [],
+                "screen": []
+              },
+              "resourceType": "image"
+            }
+          },
+          {
+            "id": "hit",
+            "group": "standard",
+            "resource": {
+              "resourceUrl": {
+                "url": "https://pcdn.goldapple.ru/p/sl/5374616e646172645f686974/6c6162656c3634633238366566316131666231663031383937323134328db8eb27223c825.png",
+                "format": [],
+                "screen": []
+              },
+              "resourceType": "image"
+            }
+          }
+        ],
+        "tags": [],
+        "favourite": false
+      }
+    ],
+    "availableInOtherCountry": false,
+    "bubbles": [
+      {
+        "title": "La Sultane de Saba",
+        "imageUrl": {
+          "url": "https://pcdn.goldapple.ru/p/ci/68a2bfd763651f4513c8fc6b/default/6369633638613262666437363336353166343531336338666336638ddde1b8d5cf314${screen}.${format}",
+          "format": [
+            "webp",
+            "png"
+          ],
+          "screen": [
+            "fullhd"
+          ]
+        },
+        "link": "/brands/la-sultane-de-saba",
+        "isAdult": false,
+        "bubbleCategoryId": 1000005584,
+        "categoryId": 1000160073,
+        "character": "LS",
+        "type": "brand"
+      }
+    ]
+  }
+}

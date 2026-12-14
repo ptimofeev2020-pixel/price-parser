@@ -89,10 +89,6 @@ price-parser/
 │   └── test_storage.py
 ├── data/
 │   └── goldapple_parfum.csv
-├── docs/
-│   ├── Презентация-защита.pptx
-│   ├── Речь-на-защиту.md
-│   └── screenshots/
 ├── main.py
 ├── requirements.txt
 └── README.md
